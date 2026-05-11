@@ -15,7 +15,7 @@ for each $0\leq w < W$, $0\leq j < J$.
 Find the allocation of workers to jobs that minimises the total penalty (the **best allocation**).
 That is, find the map $f: J\rightarrow W$, where $f(j) = w$ means "job $j$ is being done by worker $w$", such that
 
-$$\sum_{j=0}^J A[f(j), j]$$
+$$\sum_{j=0}^{J-1} A[f(j), j]$$
 
 is minimised.
 
